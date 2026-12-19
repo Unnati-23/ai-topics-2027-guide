@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12 AI Topics That Will Boom in 2027 | AI with Unnati</title>
+<meta name="description" content="A free guide by Unnati Tripathi: the 12 AI topics I think will boom in 2027. What each one means, where it stands right now, why it matters, and the free videos, courses and papers to learn it before everyone else does.">
+<meta name="theme-color" content="#D02B2F">
+<meta property="og:title" content="12 AI Topics That Will Boom in 2027. Learn them first.">
+<meta property="og:description" content="World models, spatial intelligence, AI scientists, humanoid robots, interpretability and more. What they mean and where to learn them for free. By @aiwithunnati">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#D02B2F;
+    --red-deep:#B32226;
+    --cream:#FFF8E7;
+    --cream-2:#FAEEDC;
+    --sage-bg:#F3F0DE;
+    --sage:#7F9478;
+    --ink:#1E1E1E;
+    --ink-soft:#4A4644;
+    --line:#E7DDC9;
+    --code:#1A1714;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .display{font-family:"Anton","Impact","Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+  .eyebrow{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:var(--red)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header.site{border-bottom:2px solid var(--line);padding:28px 0 20px;text-align:center}
+  header.site .brand{font-size:clamp(28px,6vw,40px);color:var(--red);text-decoration:none}
+  header.site nav{margin-top:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 26px;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:0 16px}
+  header.site nav a{text-decoration:none;color:var(--ink-soft)}
+  header.site nav a:hover{color:var(--red)}
+
+  /* Hero */
+  .hero{background:var(--red);color:var(--cream);padding:60px 0 54px}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;font-size:17px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:7px 14px;text-decoration:none;font-family:"Anton","Impact",sans-serif;letter-spacing:.12em;font-size:14px;text-transform:uppercase;color:var(--cream)}
+  .chip:hover{background:rgba(255,255,255,.24)}
+  .chip svg{width:14px;height:14px}
+  .tag{display:inline-block;margin-top:30px;background:var(--cream);color:var(--red);padding:9px 16px 7px;font-size:16px;letter-spacing:.14em}
+  .hero h1{font-size:clamp(46px,11vw,98px);margin:20px 0 24px;max-width:13ch}
+  .hero p.lede{font-size:clamp(19px,2.6vw,23px);max-width:46ch;margin:0;color:#FFF3E6}
+  .hero-cta{margin-top:34px;background:var(--cream);color:var(--ink);padding:24px 24px 22px;border-left:6px solid var(--ink);max-width:660px}
+  .hero-cta .label{font-weight:700;font-size:16px}
+  .hero-cta .label strong{color:var(--red)}
+  .hero-cta p{margin:6px 0 16px;font-size:17px;color:var(--ink-soft)}
+
+  /* Sections */
+  section.block{padding:66px 0 6px}
+  section.block h2{font-size:clamp(36px,7vw,58px);margin:12px 0 16px}
+  .intro{max-width:62ch;color:var(--ink-soft);margin:0 0 28px}
+
+  .why{background:var(--sage-bg);border-left:6px solid var(--sage);padding:24px 26px;margin:0}
+  .why .eyebrow{color:var(--sage)}
+  .why p{margin:8px 0 0}
+  .why a{color:var(--red);font-weight:700}
+
+  /* Feature strip */
+  .flow{display:grid;gap:0;border:2px solid var(--ink);background:#fff}
+  .flow div{padding:18px 20px;border-bottom:2px solid var(--ink)}
+  .flow div:last-child{border-bottom:0}
+  .flow b{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red);margin-bottom:2px}
+
+  /* Buttons */
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn{display:inline-block;background:var(--red);color:var(--cream);text-decoration:none;font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:16px;padding:14px 20px 12px;border:0;cursor:pointer;transition:background .15s}
+  .btn:hover{background:var(--red-deep)}
+  .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:var(--cream)}
+
+  /* Topic map */
+  .map{display:grid;gap:16px}
+  .cluster{background:#fff;border:2px solid var(--ink);padding:20px 20px 16px}
+  .cluster h4{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:21px;margin:0 0 4px}
+  .cluster p{margin:0 0 10px;color:var(--ink-soft);font-size:16px}
+  .cluster ol{list-style:none;padding:0;margin:0}
+  .cluster li{border-top:1.5px solid var(--line)}
+  .cluster li a{display:flex;gap:12px;align-items:baseline;padding:9px 0;text-decoration:none;font-weight:700;font-size:17px}
+  .cluster li a:hover{color:var(--red)}
+  .cluster li span{font-family:"Anton","Impact",sans-serif;color:var(--red);font-size:18px;min-width:26px;font-weight:400}
+
+  /* Topic cards */
+  .proj{background:#fff;border:3px solid var(--ink);padding:26px 20px;margin:0 0 30px;scroll-margin-top:16px}
+  .proj .ptag{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .proj .ptag span{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;padding:4px 9px 3px;background:var(--ink);color:var(--cream)}
+  .proj .ptag span.r{background:var(--red)}
+  .proj .ptag span.s{background:var(--sage)}
+  .proj h3{font-size:clamp(34px,7.5vw,54px);margin:4px 0 10px;line-height:1}
+  .proj .one{font-size:clamp(18px,2.4vw,21px);margin:0 0 16px;font-weight:500}
+  .proj h4{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:20px;margin:24px 0 6px}
+  .proj p{margin:0 0 10px}
+  .proj a{color:var(--red);font-weight:700}
+  .proj .pwhy{background:var(--cream-2);border-left:4px solid var(--red);padding:12px 16px;margin:0}
+  .now{list-style:none;padding:0;margin:6px 0 0;border:2px solid var(--ink)}
+  .now li{padding:12px 14px;border-bottom:1.5px solid var(--line);font-size:16.5px}
+  .now li:last-child{border-bottom:0}
+  .now b{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin-right:6px}
+  .learn{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+  .learn li{padding:10px 12px 10px 38px;background:var(--cream);position:relative;font-size:16px}
+  .learn li::before{content:"✓";position:absolute;left:12px;top:9px;color:var(--red);font-weight:700}
+  .warn{background:#fff;border:3px solid var(--red);padding:14px 16px;margin:14px 0 0;font-size:16px}
+  .warn b{color:var(--red)}
+
+  /* Research papers */
+  .papers{display:grid;gap:12px;margin-top:6px}
+  .paper{background:var(--cream);border:2px solid var(--ink);padding:16px 18px;font-size:16px}
+  .paper.main{background:var(--ink);color:var(--cream)}
+  .paper span{display:block}
+  .paper .plabel{display:inline-block;font-family:"Anton","Impact",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;padding:3px 8px 2px;background:var(--ink);color:var(--cream);margin-bottom:10px}
+  .paper.main .plabel{background:var(--red)}
+  .proj .paper a.ptitle{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;font-size:21px;line-height:1.15;color:var(--ink);text-decoration:none}
+  .proj .paper.main a.ptitle{color:var(--cream)}
+  .proj .paper a.ptitle::after{content:" ↗";color:var(--red)}
+  .proj .paper a.ptitle:hover{color:var(--red)}
+  .paper .pmeta{font-size:14.5px;font-weight:700;margin:6px 0;color:var(--ink-soft)}
+  .paper.main .pmeta{color:#D9CDB8}
+  .paper .pread{margin-top:10px;padding-top:10px;border-top:1.5px solid rgba(255,248,231,.22);font-size:15px}
+  .proj .paper.main .pread a{color:#FF8A7A}
+
+  /* Paper reading list */
+  .plist{list-style:none;padding:0;margin:0;border-top:3px solid var(--ink)}
+  .plist li{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:16px 0;border-bottom:1.5px solid var(--line)}
+  .plist li:last-child{border-bottom:3px solid var(--ink)}
+  .plist .pn{font-family:"Anton","Impact",sans-serif;font-size:34px;line-height:1;color:var(--red)}
+  .plist .ptopic{display:block;font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:var(--ink-soft)}
+  .plist a{display:block;font-weight:700;font-size:18px;line-height:1.35;color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px;margin:2px 0 3px}
+  .plist a:hover{color:var(--red)}
+  .plist em{font-style:normal;font-size:15px;color:var(--ink-soft)}
+  .passes{list-style:none;padding:0;margin:10px 0 0;counter-reset:p}
+  .passes li{counter-increment:p;position:relative;padding:6px 0 6px 34px}
+  .passes li::before{content:counter(p);position:absolute;left:0;top:4px;font-family:"Anton","Impact",sans-serif;font-size:22px;color:var(--sage)}
+
+  /* Resource list */
+  .res{list-style:none;padding:0;margin:8px 0 0;border-top:2px solid var(--ink)}
+  .res li{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:start;padding:11px 0;border-bottom:1.5px solid var(--line);font-size:16px}
+  .res li:last-child{border-bottom:2px solid var(--ink)}
+  .kind{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;padding:4px 0 3px;text-align:center;background:var(--ink);color:var(--cream);margin-top:2px}
+  .kind.watch{background:var(--red)}
+  .kind.try{background:var(--sage)}
+  .res a{color:var(--ink);font-weight:700;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+  .res a:hover{color:var(--red)}
+  .res em{font-style:normal;color:var(--ink-soft)}
+  .track{display:block;margin-top:16px;padding:10px 14px;background:var(--cream-2);border-left:4px solid var(--red);font-size:16px}
+
+  /* Pick your lane */
+  .pick{display:grid;gap:0;border:2px solid var(--ink);background:#fff;margin-bottom:26px}
+  .pick div{padding:18px 18px;border-bottom:2px solid var(--ink)}
+  .pick div:last-child{border-bottom:0}
+  .pick b{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red);margin-bottom:4px}
+  .pick p{margin:0 0 8px;font-size:15.5px;color:var(--ink-soft)}
+  .pick .order{display:flex;flex-wrap:wrap;gap:6px}
+  .pick .order a{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:13px;padding:4px 8px 3px;background:var(--ink);color:var(--cream);text-decoration:none}
+  .pick .order a:hover{background:var(--red)}
+
+  .note{background:#fff;border:2px solid var(--ink);padding:18px 20px;margin:12px 0}
+  .note b{color:var(--red)}
+  .note a{color:var(--red);font-weight:700}
+
+  /* CTA band */
+  .cta-band{background:var(--red);padding:66px 0;margin-top:76px}
+  .cta-card{background:var(--cream);padding:32px 26px 30px}
+  .cta-card h3{font-size:clamp(30px,6vw,46px);margin:10px 0 14px}
+  .cta-card p{margin:0 0 20px;color:var(--ink-soft);max-width:56ch}
+
+  footer.site{padding:52px 0 58px;text-align:center;color:var(--ink-soft);font-size:16px}
+  footer.site .name{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:26px;color:var(--ink)}
+  footer.site .title{margin:4px 0 12px}
+  footer.site a{color:var(--red);font-weight:700;text-decoration:none}
+  footer.site .fine{margin:22px auto 0;font-size:13px;max-width:60ch}
+  footer.site .copy{margin-top:18px;font-size:15px}
+
+  .totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--cream);font-family:"Anton","Impact",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding:10px 12px 8px;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--red)}
+
+  @media (min-width:760px){
+    .wrap{padding:0 24px}
+    .flow{grid-template-columns:repeat(5,1fr)}
+    .flow div{border-bottom:0;border-right:2px solid var(--ink)}
+    .flow div:last-child{border-right:0}
+    .map{grid-template-columns:1fr 1fr}
+    .proj{padding:32px 30px}
+    .learn{grid-template-columns:1fr 1fr}
+    .papers{grid-template-columns:3fr 2fr}
+    .papers.one{grid-template-columns:1fr}
+    .pick{grid-template-columns:1fr 1fr}
+    .pick div:nth-child(odd){border-right:2px solid var(--ink)}
+    .pick div:nth-last-child(-n+2){border-bottom:0}
+  }
+  @media (max-width:520px){
+    body{font-size:17px}
+    .res li{grid-template-columns:1fr;gap:4px}
+    .kind{justify-self:start;padding:4px 9px 3px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <a class="brand display" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">AI with Unnati</a>
+  <nav aria-label="Guide sections">
+    <a href="#map">The 12</a>
+    <a href="#topics">Explained</a>
+    <a href="#papers">12 papers</a>
+    <a href="#start">Where to start</a>
+    <a href="#basics">The basics</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="byline">
+      <span>A free guide by <strong>Unnati Tripathi</strong></span>
+      <a class="chip" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @aiwithunnati
+      </a>
+    </div>
+    <span class="tag display">Free guide · Get ahead of 2027</span>
+    <h1 class="display">12 AI topics that will boom in 2027. Learn them first.</h1>
+    <p class="lede">I genuinely think these are the topics that will blow up next year. Learn them before everyone else does, and you won't be chasing the wave. You'll be ahead of it. For each one: what it means, where it stands right now, why it matters, the research paper to start with, and free videos and courses to learn it.</p>
+    <div class="hero-cta">
+      <div class="label">How to use this: <strong>pick 2, not 12</strong></div>
+      <p>Skim the map, read the topics that excite you, then follow the "Where to start" lane that fits you. Every resource here is free, and there's a reading list of all 12 starter papers. Last checked: 19 December 2026.</p>
+      <div class="btn-row">
+        <a class="btn" href="#map">See the 12</a>
+        <a class="btn ghost" href="#papers">The 12 papers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="block" id="map">
+  <div class="wrap">
+    <span class="eyebrow">Part 01 · The map</span>
+    <h2 class="display">12 topics, 4 big shifts</h2>
+    <p class="intro">These aren't 12 random buzzwords. They fall into four shifts that are happening at the same time. Tap any topic to jump to it.</p>
+
+    <div class="map">
+      <div class="cluster">
+        <h4>AI meets the physical world</h4>
+        <p>AI that understands space, physics and bodies.</p>
+        <ol>
+          <li><a href="#t1"><span>01</span>World models</a></li>
+          <li><a href="#t2"><span>02</span>Spatial intelligence</a></li>
+          <li><a href="#t8"><span>08</span>Humanoid robots</a></li>
+        </ol>
+      </div>
+      <div class="cluster">
+        <h4>AI does science</h4>
+        <p>AI that reads biology and runs research.</p>
+        <ol>
+          <li><a href="#t3"><span>03</span>Biological foundation models</a></li>
+          <li><a href="#t6"><span>06</span>AI scientists</a></li>
+          <li><a href="#t7"><span>07</span>AI-driven drug discovery</a></li>
+        </ol>
+      </div>
+      <div class="cluster">
+        <h4>AI that acts for you</h4>
+        <p>Agents that remember, learn and pay.</p>
+        <ol>
+          <li><a href="#t4"><span>04</span>Continual learning</a></li>
+          <li><a href="#t5"><span>05</span>Agent economies</a></li>
+          <li><a href="#t9"><span>09</span>Persistent personal agents</a></li>
+        </ol>
+      </div>
+      <div class="cluster">
+        <h4>Inside the model</h4>
+        <p>How AI works, what replaces it, and AI that builds AI.</p>
+        <ol>
+          <li><a href="#t10"><span>10</span>Mechanistic interpretability</a></li>
+          <li><a href="#t11"><span>11</span>Post-transformer architectures</a></li>
+          <li><a href="#t12"><span>12</span>Recursive self-improvement</a></li>
+        </ol>
+      </div>
+    </div>
+
+    <h3 class="display" style="font-size:26px;margin:40px 0 12px">Every topic below has the same 5 parts</h3>
+    <div class="flow">
+      <div><b>What it means</b>In plain English, no jargon.</div>
+      <div><b>Where it is now</b>What actually shipped by December 2026.</div>
+      <div><b>Why it matters</b>Who will use it and what jobs it creates.</div>
+      <div><b>The papers</b>The research paper to start with, and what to read next.</div>
+      <div><b>Learn it free</b>Videos, courses and things to try.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section class="block" id="topics">
+  <div class="wrap">
+    <span class="eyebrow">Part 02 · The 12, explained</span>
+    <h2 class="display">What they mean and how to learn them</h2>
+    <p class="intro">I've included an honest "reality check" for each one, because some of these are hyped well past what's actually working. Knowing the difference is part of being early.</p>
+
+    <!-- 01 WORLD MODELS -->
+    <article class="proj" id="t1">
+      <div class="ptag"><span class="r">Topic 01</span><span>AI meets the physical world</span></div>
+      <h3 class="display">World models</h3>
+      <p class="one">AI that learns how the world works well enough to imagine what happens next.</p>
+
+      <h4>What it means</h4>
+      <p>A chatbot predicts the next word. A world model predicts the next moment: if I push this cup, it falls and spills. You give it what it sees plus an action, and it simulates what happens.</p>
+      <p>There are two camps. One generates the next frame as video you can walk around in, like Google DeepMind's Genie and NVIDIA's Cosmos. The other, which Meta's chief scientist Yann LeCun backs, predicts a compressed summary of what happens instead of every pixel. That's Meta's V-JEPA.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Genie 4</b>Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/" target="_blank" rel="noopener">announced it in October 2026</a>. It generates worlds you can explore in real time, change with text prompts, and it now makes its own sound. It's still a research preview, and worlds only stay consistent for a few minutes.</li>
+        <li><b>V-JEPA 2</b>Meta's model <a href="https://ai.meta.com/vjepa/" target="_blank" rel="noopener">learned from over a million hours of video</a> and could then control a robot arm in new situations with very little robot data.</li>
+        <li><b>Cosmos</b>NVIDIA's <a href="https://www.nvidia.com/en-us/ai/cosmos/" target="_blank" rel="noopener">open world models</a> are built to generate training data for robots and self-driving cars.</li>
+      </ul>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Robots and self-driving cars can practise millions of times in simulation instead of crashing in the real world.</li>
+        <li>Games, films and training sims generated on the fly.</li>
+        <li>AI that can plan: "if I do X, then Y happens".</li>
+        <li>It's the missing piece most labs think current chatbots lack.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/1803.10122" target="_blank" rel="noopener">World Models</a>
+          <span class="pmeta">David Ha &amp; Jürgen Schmidhuber · 2018</span>
+          <span class="pdesc">The paper that named the field. An AI learns a racing game by practising inside its own "dream" of it.</span>
+          <span class="pread"><strong>How to read it:</strong> Read the <a href="https://worldmodels.github.io/" target="_blank" rel="noopener">interactive version</a> first. It has demos you can play with.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2506.09985" target="_blank" rel="noopener">V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning</a>
+          <span class="pmeta">Assran et al., Meta · 2025</span>
+          <span class="pdesc">Meta's world model learns from over a million hours of video, then plans robot actions.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=ECWC-YlAk1o" target="_blank" rel="noopener">World Models explained in 10 min</a> <em>· Caleb Writes Code, 10 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=72Xj8k5WQX4" target="_blank" rel="noopener">Yann LeCun: World Models, enabling the next AI revolution</a> <em>· ETH Zurich, 59 min. The case for the second camp.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=n5x6yXDj0uo" target="_blank" rel="noopener">Genie 3: An infinite world model</a> <em>· Google DeepMind podcast, 1 hr. How the people who built it think.</em></span></li>
+        <li><span class="kind try">Code</span><span><a href="https://github.com/nvidia-cosmos" target="_blank" rel="noopener">NVIDIA Cosmos on GitHub</a> <em>· Open models and example code if you want to run one.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can explain the difference between a model that draws the next frame and one that predicts a summary, and why a robot needs one of them.</span>
+    </article>
+
+    <!-- 02 SPATIAL INTELLIGENCE -->
+    <article class="proj" id="t2">
+      <div class="ptag"><span class="r">Topic 02</span><span>AI meets the physical world</span></div>
+      <h3 class="display">Spatial intelligence</h3>
+      <p class="one">AI that understands 3D space: depth, distance, objects, and how things fit together.</p>
+
+      <h4>What it means</h4>
+      <p>Most AI today sees flat pixels and reads text. Spatial intelligence is the ability to perceive, reason about and create in 3D: knowing the mug is behind the laptop, how far away it is, and how to reach it.</p>
+      <p>Fei-Fei Li, who created ImageNet and started the deep learning boom in computer vision, calls this AI's next frontier. Her argument: language alone won't get us to truly intelligent machines. It overlaps with world models. World models are about <em>how things change</em>; spatial intelligence is about <em>where things are</em>.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Marble</b>Fei-Fei Li's company World Labs <a href="https://techcrunch.com/2025/11/12/fei-fei-lis-world-labs-speeds-up-the-world-model-race-with-marble-its-first-commercial-product/" target="_blank" rel="noopener">launched Marble</a>, which turns text, a photo or a video into a 3D world you can save, edit and export into game and VFX tools.</li>
+        <li><b>CES 2026</b>Li <a href="https://www.fastcompany.com/91503667/world-labs-most-innovative-companies-2026" target="_blank" rel="noopener">demoed Marble on stage</a> during AMD's keynote, building a 3D world that follows physics.</li>
+        <li><b>3D splats</b>Gaussian splatting, a technique for building 3D scenes from ordinary photos, has become the standard way these worlds are stored and rendered.</li>
+      </ul>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>AR and VR that actually understands your room.</li>
+        <li>Architecture, interior design and real-estate walkthroughs from a few photos.</li>
+        <li>Game levels and film sets generated in minutes.</li>
+        <li>Robots that can find and handle objects.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2412.14171" target="_blank" rel="noopener">Thinking in Space: How Multimodal LLMs See, Remember, and Recall Spaces</a>
+          <span class="pmeta">Yang et al., with Fei-Fei Li &amp; Saining Xie · 2024</span>
+          <span class="pdesc">Tests whether AI models can remember and reason about rooms from video. They're far behind humans, which is exactly why this field is wide open.</span>
+          <span class="pread"><strong>How to read it:</strong> Look at the example questions in Figure 1 and the human vs AI scores.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2308.04079" target="_blank" rel="noopener">3D Gaussian Splatting for Real-Time Radiance Field Rendering</a>
+          <span class="pmeta">Kerbl et al. · 2023</span>
+          <span class="pdesc">The technique that turns ordinary photos into real-time 3D scenes. It's under the hood of most 3D world tools.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=y8NtMZ7VGmU" target="_blank" rel="noopener">With Spatial Intelligence, AI Will Understand the Real World</a> <em>· Fei-Fei Li, TED, 15 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=hORDMRY_bZ0" target="_blank" rel="noopener">Fei-Fei Li's $8B World Model</a> <em>· Welch Labs, 43 min. A beautiful visual deep dive.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence" target="_blank" rel="noopener">From Words to Worlds</a> <em>· Fei-Fei Li's own essay on why spatial intelligence comes next.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://cs231n.stanford.edu/" target="_blank" rel="noopener">Stanford CS231n: Deep Learning for Computer Vision</a> <em>· Free slides and notes; <a href="https://www.youtube.com/watch?v=2fq9wYslV0A" target="_blank" rel="noopener">lecture 1 on YouTube</a>. The foundation for all of this.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://marble.worldlabs.ai/" target="_blank" rel="noopener">Marble by World Labs</a> <em>· Turn one photo into a 3D world. Check the current free plan when you sign up.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can explain to a friend why a single photo isn't enough for a robot to pick up a mug, and what extra information it needs.</span>
+    </article>
+
+    <!-- 03 BIO FOUNDATION MODELS -->
+    <article class="proj" id="t3">
+      <div class="ptag"><span class="r">Topic 03</span><span>AI does science</span></div>
+      <h3 class="display">Biological foundation models</h3>
+      <p class="one">ChatGPT-style models trained on DNA, proteins and cells instead of words.</p>
+
+      <h4>What it means</h4>
+      <p>DNA is a sequence of four letters. Proteins are sequences of 20. That's a language, with its own grammar. Train a giant model on billions of these sequences and it learns the grammar of life.</p>
+      <p>Once it has, it can predict whether a mutation is harmful, design new proteins, or simulate how a cell reacts to a drug. That last one is called a "virtual cell", and it's the field's big goal.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Evo 2</b>Arc Institute's DNA model, trained on about 9 trillion DNA letters from every domain of life, was <a href="https://www.nature.com/articles/s41586-026-10176-5" target="_blank" rel="noopener">published in Nature in 2026</a>. The model, code and data are all open.</li>
+        <li><b>ESM3</b>EvolutionaryScale's protein model <a href="https://www.evolutionaryscale.ai/blog/esm3-release" target="_blank" rel="noopener">designed a new glowing protein</a> that's very different from any known in nature.</li>
+        <li><b>Virtual cells</b>Arc's <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026" target="_blank" rel="noopener">2026 Virtual Cell Challenge</a> asks models to predict how cell types they've never seen respond to changes.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> a 2026 benchmark found several single-cell foundation models <a href="https://arxiv.org/pdf/2602.16696" target="_blank" rel="noopener">didn't beat simple baselines</a> at predicting how cells respond. The DNA and protein models are strong; the cell models are still being proven. People who can test these models honestly are in demand.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Faster diagnosis of genetic diseases.</li>
+        <li>Designing enzymes, vaccines and drugs.</li>
+        <li>Engineering crops that handle heat and drought.</li>
+        <li>It's the base layer that AI drug discovery (Topic 07) is built on.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://www.nature.com/articles/s41586-026-10176-5" target="_blank" rel="noopener">Genome modelling and design across all domains of life with Evo 2</a>
+          <span class="pmeta">Brixi et al., Arc Institute · Nature, 2026</span>
+          <span class="pdesc">A DNA model trained on about 9 trillion letters that spots harmful mutations and designs new DNA.</span>
+          <span class="pread"><strong>How to read it:</strong> Start with the abstract and Figure 1. If the journal page is paywalled for you, the <a href="https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1" target="_blank" rel="noopener">free preprint</a> is on bioRxiv.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.biorxiv.org/content/10.1101/2024.07.01.600583v1" target="_blank" rel="noopener">Simulating 500 million years of evolution with a language model</a>
+          <span class="pmeta">Hayes et al., EvolutionaryScale · ESM3, 2024</span>
+          <span class="pdesc">The ESM3 paper: a protein model that designed a new glowing protein, far from anything in nature.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=o_w-E--u7GQ" target="_blank" rel="noopener">Building Evo 2: A Language Model for DNA Generation</a> <em>· Arc Institute, 5 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=bzSdgzDVpq4" target="_blank" rel="noopener">AI Virtual Cell Models: How AI is Accelerating Science</a> <em>· Priscilla Chan &amp; Stephen Quake, Biohub, 38 min.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://www.ebi.ac.uk/training/online/courses/alphafold/" target="_blank" rel="noopener">AlphaFold: a practical guide</a> <em>· EMBL-EBI, free. The friendliest intro to AI for proteins.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://www.evolutionaryscale.ai/blog/esm3-release" target="_blank" rel="noopener">ESM3: Simulating 500 million years of evolution</a> <em>· EvolutionaryScale's plain-English blog version of the paper.</em></span></li>
+        <li><span class="kind try">Code</span><span><a href="https://github.com/ArcInstitute/evo2" target="_blank" rel="noopener">Evo 2 on GitHub</a> <em>· Run it on a DNA sequence yourself.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can explain why DNA can be treated like a language, and name one job a protein model can do that used to take a lab months.</span>
+    </article>
+
+    <!-- 04 CONTINUAL LEARNING -->
+    <article class="proj" id="t4">
+      <div class="ptag"><span class="r">Topic 04</span><span>AI that acts for you</span></div>
+      <h3 class="display">Continual learning</h3>
+      <p class="one">AI that keeps learning after it's released, without forgetting what it already knew.</p>
+
+      <h4>What it means</h4>
+      <p>Today's models are frozen the day training ends. Anything they "learn" in your chat lives in the conversation and is gone when it ends. And if you train them on new material, they tend to overwrite old knowledge. That's called <strong>catastrophic forgetting</strong>.</p>
+      <p>Continual learning means AI that learns the way you do: a bit more every day, without wiping what came before.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Nested Learning</b>Google Research <a href="https://research.google/blog/introducing-nested-learning-a-new-ml-paradigm-for-continual-learning/" target="_blank" rel="noopener">proposed treating a model as layers of learners</a> that update at different speeds, like short-term and long-term memory.</li>
+        <li><b>Titans</b>A Google design that <a href="https://arxiv.org/abs/2501.00663" target="_blank" rel="noopener">adds a memory that keeps updating while the model is being used</a>, guided by how "surprised" it is.</li>
+        <li><b>Still open</b>2026 surveys still call forgetting <a href="https://arxiv.org/abs/2603.12658" target="_blank" rel="noopener">unsolved at large scale</a>. Many in the field expect real progress in 2027.</li>
+      </ul>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Assistants that actually get better at your job over weeks.</li>
+        <li>Models that stay up to date without expensive retraining.</li>
+        <li>It's what makes personal agents (Topic 09) truly personal.</li>
+        <li>Whoever cracks it at scale changes how every AI product works.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/1612.00796" target="_blank" rel="noopener">Overcoming catastrophic forgetting in neural networks</a>
+          <span class="pmeta">Kirkpatrick et al., DeepMind · 2016</span>
+          <span class="pdesc">The classic. It protects the parts of a network that matter for old tasks while it learns new ones.</span>
+          <span class="pread"><strong>How to read it:</strong> Read the abstract, then the Atari games experiment.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2512.24695" target="_blank" rel="noopener">Nested Learning: The Illusion of Deep Learning Architectures</a>
+          <span class="pmeta">Behrouz et al., Google · NeurIPS 2025</span>
+          <span class="pdesc">The paper behind Google's new continual learning approach and its Hope model.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=vjaq03IYgSk" target="_blank" rel="noopener">Continual Learning and Catastrophic Forgetting</a> <em>· Paul Hand, 42 min. A clear lecture on the core problem. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=bBvfozmEAGw" target="_blank" rel="noopener">Nested Learning: Ali Behrouz on the quest for continual learning</a> <em>· Cognitive Revolution podcast, 3 hrs. Long, but it's the researcher behind it.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://www.youtube.com/watch?v=UnCAdBtvZhc" target="_blank" rel="noopener">ContinualAI course: Understanding Catastrophic Forgetting</a> <em>· Free lecture series from the field's open community.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://research.google/blog/introducing-nested-learning-a-new-ml-paradigm-for-continual-learning/" target="_blank" rel="noopener">Introducing Nested Learning</a> <em>· Google Research blog, 10 min.</em></span></li>
+        <li><span class="kind try">Code</span><span><a href="https://avalanche.continualai.org/" target="_blank" rel="noopener">Avalanche</a> <em>· An open-source library with ready-made continual learning experiments.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can fine-tune a small model on a new task, measure how much it forgot about the old one, and try one fix.</span>
+    </article>
+
+    <!-- 05 AGENT ECONOMIES -->
+    <article class="proj" id="t5">
+      <div class="ptag"><span class="r">Topic 05</span><span>AI that acts for you</span></div>
+      <h3 class="display">Agent economies</h3>
+      <p class="one">AI agents that buy, sell, pay and hire other agents on your behalf.</p>
+
+      <h4>What it means</h4>
+      <p>Once agents can do real tasks, they need to transact. They pay for a data source, book a flight, or pay another agent to do part of a job. That needs new rails: a way to prove who the agent works for, what it's allowed to spend ("up to ₹4,000 on groceries"), and how it pays.</p>
+
+      <h4>Where it is now</h4>
+      <p>A stack of open protocols is forming, each doing one job:</p>
+      <ul class="now">
+        <li><b>MCP</b><a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener">Connects agents to tools and data.</a></li>
+        <li><b>A2A</b><a href="https://a2a-protocol.org/" target="_blank" rel="noopener">Lets agents talk to other agents.</a></li>
+        <li><b>AP2</b>Google's <a href="https://ap2-protocol.org/" target="_blank" rel="noopener">Agent Payments Protocol</a> uses signed "mandates" that prove what you actually approved.</li>
+        <li><b>ACP</b>Stripe and OpenAI's <a href="https://www.agenticcommerce.dev/" target="_blank" rel="noopener">Agentic Commerce Protocol</a> lets you check out inside a chat.</li>
+        <li><b>x402</b>Coinbase's <a href="https://www.x402.org/" target="_blank" rel="noopener">open standard</a> lets an agent pay per request over the web, in stablecoins, in seconds.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> the big transaction numbers you'll see quoted for these protocols are <a href="https://www.openhermit.com/blog/ap2-acp-x402-comparison-2026" target="_blank" rel="noopener">largely test traffic</a>, and the protocols don't fully work together yet. That's what "early" looks like.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>A new kind of customer: businesses will sell to agents, not just people.</li>
+        <li>Developers can charge per call for APIs and data.</li>
+        <li>"Agent-ready" stores will become the new SEO.</li>
+        <li>Huge demand in fintech, payments and trust and safety.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers one">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2509.10147" target="_blank" rel="noopener">Virtual Agent Economies</a>
+          <span class="pmeta">Tomašev et al., Google DeepMind · 2025</span>
+          <span class="pdesc">Maps how AI agents could form their own economy: markets, payments, the risks, and how to keep humans in control.</span>
+          <span class="pread"><strong>How to read it:</strong> Read the introduction and the sections on design choices. No maths needed.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=S6wc6yvoZLY" target="_blank" rel="noopener">AI agents are paying each other now…</a> <em>· Fireship, 5 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=TeatKtL35uE" target="_blank" rel="noopener">x402 Explained: How AI Agents Pay APIs with Stablecoins</a> <em>· 10 min.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">Hugging Face AI Agents Course</a> <em>· Free, with a certificate. Learn to build the agents first.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://ap2-protocol.org/" target="_blank" rel="noopener">AP2 docs</a> and <a href="https://www.x402.org/" target="_blank" rel="noopener">x402.org</a> <em>· Read the "how it works" pages for both, then compare.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can draw how an agent buys something for you: who approves it, who pays, and who checks it was the right thing.</span>
+    </article>
+
+    <!-- 06 AI SCIENTISTS -->
+    <article class="proj" id="t6">
+      <div class="ptag"><span class="r">Topic 06</span><span>AI does science</span></div>
+      <h3 class="display">AI scientists</h3>
+      <p class="one">AI systems that run the whole research loop: read papers, form ideas, run experiments and write up results.</p>
+
+      <h4>What it means</h4>
+      <p>Science is a loop: guess how the world works, test it, learn from the result, repeat. An AI scientist is a team of AI agents that does each step. Some only work on computers. Others are connected to robotic labs that run the experiments.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Co-Scientist</b>Google's <a href="https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/" target="_blank" rel="noopener">multi-agent system</a> generates and debates hypotheses. Some of its ideas have been confirmed in real lab experiments.</li>
+        <li><b>Robin</b>FutureHouse's system <a href="https://www.futurehouse.org/" target="_blank" rel="noopener">identified an existing glaucoma drug</a>, ripasudil, as a candidate treatment for dry macular degeneration. Its spin-out, <a href="https://edisonscientific.com/" target="_blank" rel="noopener">Edison Scientific</a>, launched the Kosmos AI scientist.</li>
+        <li><b>Big money</b>Periodic Labs, founded by former OpenAI and DeepMind researchers, is pairing AI with autonomous labs to discover new materials, and was <a href="https://www.forbes.com/sites/iainmartin/2026/05/07/former-openai-researcher-to-raise-500-million-for-ai-science-startup/" target="_blank" rel="noopener">reported in May 2026</a> to be raising about $500 million.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> few of these discoveries have been independently confirmed yet. The real test is results that other labs can reproduce, not impressive-sounding predictions.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Science that moves in weeks, not years.</li>
+        <li>For students: literature reviews and research ideas in an afternoon.</li>
+        <li>New roles in lab automation and research engineering.</li>
+        <li>It connects directly to drug discovery and to AI improving AI.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2502.18864" target="_blank" rel="noopener">Accelerating scientific discovery with Co-Scientist</a>
+          <span class="pmeta">Gottweis et al., Google · 2025 (first titled "Towards an AI co-scientist")</span>
+          <span class="pdesc">How a team of AI agents proposes, debates and ranks hypotheses, with results tested in real labs.</span>
+          <span class="pread"><strong>How to read it:</strong> Skip ahead to the drug repurposing and lab validation results, then go back to how the agents work.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2408.06292" target="_blank" rel="noopener">The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery</a>
+          <span class="pmeta">Lu et al., Sakana AI · 2024</span>
+          <span class="pdesc">The first system to write full research papers end to end, including reviewing its own work.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=aSY_vFFmkW0" target="_blank" rel="noopener">Generating novel scientific hypotheses with Co-Scientist</a> <em>· Google DeepMind, 6 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=wNH3q9pqn0U" target="_blank" rel="noopener">Real-time Experiments with an AI Co-Scientist</a> <em>· Stefania Druga at AI Engineer, 19 min.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/" target="_blank" rel="noopener">Accelerating scientific breakthroughs with an AI co-scientist</a> <em>· Google Research blog.</em></span></li>
+        <li><span class="kind try">Code</span><span><a href="https://github.com/SakanaAI/AI-Scientist" target="_blank" rel="noopener">The AI Scientist by Sakana AI</a> <em>· Open-source system that writes full research papers. Read the code to see how the loop works.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can use an AI research agent to review the literature on one narrow question, and you've checked every citation it gave you yourself.</span>
+    </article>
+
+    <!-- 07 DRUG DISCOVERY -->
+    <article class="proj" id="t7">
+      <div class="ptag"><span class="r">Topic 07</span><span>AI does science</span></div>
+      <h3 class="display">AI-driven drug discovery</h3>
+      <p class="one">Using AI to find what to target and design the molecule, in months instead of years.</p>
+
+      <h4>What it means</h4>
+      <p>A new drug usually takes over 10 years and billions of dollars, and most candidates fail in clinical trials. AI helps at every step: finding the protein that causes a disease, predicting its 3D shape, designing a molecule that fits it, and flagging toxic ones early.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Rentosertib</b>Insilico Medicine used AI to find both the target and the molecule for a lung disease called IPF. Its Phase 2a results were <a href="https://www.nature.com/articles/s41591-025-03743-2" target="_blank" rel="noopener">published in Nature Medicine</a>, and a Phase 3 trial began in 2026.</li>
+        <li><b>Isomorphic</b>Google DeepMind's drug spin-out, built on AlphaFold, is preparing its first human trials.</li>
+        <li><b>Free tools</b>Anyone can predict protein structures on <a href="https://alphafoldserver.com/" target="_blank" rel="noopener">AlphaFold Server</a>.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> as of late 2026, no AI-discovered drug has been approved by a major regulator. 2027 and 2028 are when the first big trial results land, which is exactly why now is the time to learn it.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Cheaper medicines and treatments for rare diseases.</li>
+        <li>One of the biggest-money uses of AI in health.</li>
+        <li>Fast-growing roles in computational biology and chemistry.</li>
+        <li>Pharma is hiring people who speak both AI and biology.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://www.nature.com/articles/s41591-025-03743-2" target="_blank" rel="noopener">A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial</a>
+          <span class="pmeta">Xu et al., Insilico Medicine · Nature Medicine, 2025</span>
+          <span class="pdesc">The first real human trial results for a drug where AI found both the target and the molecule.</span>
+          <span class="pread"><strong>How to read it:</strong> Read the abstract and the main results figure. You don't need medical training to follow it.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.nature.com/articles/s41586-024-07487-w" target="_blank" rel="noopener">Accurate structure prediction of biomolecular interactions with AlphaFold 3</a>
+          <span class="pmeta">Abramson et al., Google DeepMind &amp; Isomorphic Labs · Nature, 2024</span>
+          <span class="pdesc">Predicts how proteins, DNA and drug molecules fit together. The engine behind modern AI drug design.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=XpIMuCeEtSk" target="_blank" rel="noopener">A quest for a cure: AI drug design</a> <em>· Isomorphic Labs / Google DeepMind, 47 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=_CMciUnwEgQ" target="_blank" rel="noopener">A Revolution in Medicine: AlphaFold and Drug Design Explained</a> <em>· StarTalk, 8 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://alphafoldserver.com/" target="_blank" rel="noopener">AlphaFold Server</a> <em>· Free. Paste a protein sequence and see its predicted 3D shape.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://deepchem.io/tutorials/" target="_blank" rel="noopener">DeepChem tutorials</a> <em>· Free notebooks on machine learning for molecules and drugs.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can predict a protein's structure on AlphaFold Server and explain what that tells someone designing a drug.</span>
+    </article>
+
+    <!-- 08 HUMANOIDS -->
+    <article class="proj" id="t8">
+      <div class="ptag"><span class="r">Topic 08</span><span>AI meets the physical world</span></div>
+      <h3 class="display">Humanoid robots</h3>
+      <p class="one">Human-shaped robots with AI "brains" that can do physical work in factories and homes.</p>
+
+      <h4>What it means</h4>
+      <p>Robots used to be programmed one move at a time. The new ones run <strong>vision-language-action models</strong>: they see the scene, understand an instruction like "put the dishes away", and work out the movements themselves. They're human-shaped because our world is built for human bodies: stairs, door handles, shelves.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>1X NEO</b>A $20,000 home humanoid. 1X <a href="https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory-in-Hayward-CA" target="_blank" rel="noopener">opened its factory in April 2026</a> with first customer deliveries planned for 2026. Early units are partly remote-controlled by humans.</li>
+        <li><b>Figure</b>Figure's robots run on its own <a href="https://www.figure.ai/news/helix" target="_blank" rel="noopener">Helix model</a> and have been working in BMW's Spartanburg car plant.</li>
+        <li><b>Open models</b>NVIDIA's <a href="https://developer.nvidia.com/isaac/gr00t" target="_blank" rel="noopener">GR00T</a> and Hugging Face's <a href="https://github.com/huggingface/lerobot" target="_blank" rel="noopener">LeRobot</a> let anyone train robot brains.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> no humanoid is doing your laundry unsupervised yet, and Tesla's Optimus is still in development. But factory pilots are real, and 2027 is when home robots get tested in thousands of real homes.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Labour shortages in manufacturing, logistics and elder care.</li>
+        <li>Robotics is the most hands-on AI career there is.</li>
+        <li>New jobs: robot trainers, data collectors, safety testers.</li>
+        <li>It's where world models and spatial intelligence get a body.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2410.24164" target="_blank" rel="noopener">π0: A Vision-Language-Action Flow Model for General Robot Control</a>
+          <span class="pmeta">Black et al., Physical Intelligence · 2024</span>
+          <span class="pdesc">One model that folds laundry, clears tables and assembles boxes, across different kinds of robots.</span>
+          <span class="pread"><strong>How to read it:</strong> Read Figure 1 and the task results. This is the paper that made vision-language-action models click for most people.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2503.14734" target="_blank" rel="noopener">GR00T N1: An Open Foundation Model for Generalist Humanoid Robots</a>
+          <span class="pmeta">NVIDIA · 2025</span>
+          <span class="pdesc">NVIDIA's open model built specifically for humanoids, with a fast "reflex" system and a slower "thinking" system.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=mWKYvT9Lc50" target="_blank" rel="noopener">What Is a Humanoid Foundation Model? An Introduction to GR00T N1</a> <em>· NVIDIA at AI Engineer, 18 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=L0uxfZMlkag" target="_blank" rel="noopener">LeRobot: Lowering the entry barrier to AI for robotics</a> <em>· Google for Developers, 15 min.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://huggingface.co/learn/robotics-course" target="_blank" rel="noopener">Hugging Face Robotics Course</a> <em>· Free and hands-on, built around LeRobot.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://modernrobotics.northwestern.edu/" target="_blank" rel="noopener">Modern Robotics (Northwestern)</a> <em>· Free textbook and videos on how robots move.</em></span></li>
+        <li><span class="kind try">Code</span><span><a href="https://github.com/huggingface/lerobot" target="_blank" rel="noopener">LeRobot on GitHub</a> <em>· Train a policy in simulation, no robot needed.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you've trained a robot policy in LeRobot's simulator and can explain what a vision-language-action model does.</span>
+    </article>
+
+    <!-- 09 PERSONAL AGENTS -->
+    <article class="proj" id="t9">
+      <div class="ptag"><span class="r">Topic 09</span><span>AI that acts for you</span></div>
+      <h3 class="display">Persistent personal agents</h3>
+      <p class="one">An AI assistant that's always on, remembers you, and gets things done across your apps.</p>
+
+      <h4>What it means</h4>
+      <p>Today you open a chat, ask, and close it. A persistent agent runs in the background 24/7. It remembers your preferences, your projects and what you said last month. It messages you on WhatsApp or Telegram, handles your inbox and calendar, and works even when your laptop is shut.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>OpenClaw</b>The <a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener">open-source agent</a> that made this a category in early 2026. It runs on your own machine or a small server and stores its memory as plain files you can read.</li>
+        <li><b>Big labs</b>The major AI companies are shipping cloud versions that keep working while your devices are off.</li>
+        <li><b>Memory</b>The hard part is what to remember and what to forget. Tools like <a href="https://github.com/letta-ai/letta" target="_blank" rel="noopener">Letta</a> (formerly MemGPT) are built just for agent memory.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> security is the big risk. 2026 saw exposed OpenClaw setups and <a href="https://ocdevel.com/mlg/mla-29" target="_blank" rel="noopener">critical vulnerabilities</a>. Giving an agent your email and accounts is a real risk, so practise on a spare account, never your main one.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Hours back every week on admin, email and scheduling.</li>
+        <li>Memory design is a hot, unsolved engineering problem.</li>
+        <li>Agent security is becoming its own career.</li>
+        <li>It's the product most people will feel first.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2310.08560" target="_blank" rel="noopener">MemGPT: Towards LLMs as Operating Systems</a>
+          <span class="pmeta">Packer et al., UC Berkeley · 2023</span>
+          <span class="pdesc">Gives an AI a memory system like a computer's: what to keep close, what to store away, and when to swap.</span>
+          <span class="pread"><strong>How to read it:</strong> Figure 1 explains the whole idea in one picture.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2304.03442" target="_blank" rel="noopener">Generative Agents: Interactive Simulacra of Human Behavior</a>
+          <span class="pmeta">Park et al., Stanford &amp; Google · 2023</span>
+          <span class="pdesc">25 AI characters living in a small town who remember, reflect and plan. The paper that made agent memory famous.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=L7FF8Zgab3M" target="_blank" rel="noopener">What is OpenClaw? Inside AI Agents, LLMs and the Agentic Loop</a> <em>· IBM Technology, 12 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=qh5tP6PBZ6U" target="_blank" rel="noopener">How AI Agent Memory Works: MemGPT &amp; Memory Types</a> <em>· Stanford CS329Z lecture, 79 min.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://www.deeplearning.ai/short-courses/llms-as-operating-systems-agent-memory/" target="_blank" rel="noopener">LLMs as Operating Systems: Agent Memory</a> <em>· DeepLearning.AI short course, free.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">Building effective agents</a> <em>· Anthropic. The clearest guide to how agents are designed.</em></span></li>
+        <li><span class="kind try">Code</span><span><a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener">OpenClaw on GitHub</a> <em>· Set it up on a spare account and read its memory files.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> your agent remembers something you told it on Monday and uses it on Friday without being reminded.</span>
+    </article>
+
+    <!-- 10 MECH INTERP -->
+    <article class="proj" id="t10">
+      <div class="ptag"><span class="r">Topic 10</span><span>Inside the model</span></div>
+      <h3 class="display">Mechanistic interpretability</h3>
+      <p class="one">Opening up an AI model to see how it actually thinks, one concept and one circuit at a time.</p>
+
+      <h4>What it means</h4>
+      <p>We train AI models, but we don't really know how they work inside. Mechanistic interpretability is reverse-engineering: finding the "features" a model uses (concepts like "a bridge" or "this is a lie") and tracing the "circuits" that connect them into an answer. Think of it as neuroscience for AI.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>Tracing thoughts</b>Anthropic <a href="https://www.anthropic.com/research/tracing-thoughts-language-model" target="_blank" rel="noopener">traced how Claude works step by step</a>, and found it plans rhymes before writing a line of poetry and does mental maths along several paths at once.</li>
+        <li><b>Open tools</b><a href="https://www.neuronpedia.org/" target="_blank" rel="noopener">Neuronpedia</a> lets anyone explore features inside real models, and circuit-tracing tools are open source.</li>
+        <li><b>2026 research</b>Labs are now automating the slow parts, like labelling features with AI, while researchers debate how reliable these maps really are.</li>
+      </ul>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Catching a model that's being deceptive or unsafe.</li>
+        <li>Fixing bugs in a model, not just in its prompt.</li>
+        <li>Steering behaviour by turning features up or down.</li>
+        <li>A small, welcoming field where a student with a laptop can contribute.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://transformer-circuits.pub/2025/attribution-graphs/biology.html" target="_blank" rel="noopener">On the Biology of a Large Language Model</a>
+          <span class="pmeta">Lindsey et al., Anthropic · 2025</span>
+          <span class="pdesc">Traces how Claude plans rhymes, does mental maths and decides when to refuse, step by step.</span>
+          <span class="pread"><strong>How to read it:</strong> It's long. Pick two case studies that interest you, like poetry or maths, and read just those.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://transformer-circuits.pub/2021/framework/index.html" target="_blank" rel="noopener">A Mathematical Framework for Transformer Circuits</a>
+          <span class="pmeta">Elhage et al., Anthropic · 2021</span>
+          <span class="pdesc">The foundation paper for reading a transformer like a circuit diagram.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Bj9BD2D3DzA" target="_blank" rel="noopener">Tracing the thoughts of a large language model</a> <em>· Anthropic, 3 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=0704iLc55Fs" target="_blank" rel="noopener">An Introduction to Mechanistic Interpretability</a> <em>· Neel Nanda (Google DeepMind), 25 min.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://arena.education/" target="_blank" rel="noopener">ARENA</a> <em>· Free hands-on curriculum. Chapter 1 builds a transformer and then takes it apart.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://www.neelnanda.io/mechanistic-interpretability/getting-started" target="_blank" rel="noopener">Getting started in mechanistic interpretability</a> <em>· Neel Nanda's roadmap for beginners.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.neuronpedia.org/" target="_blank" rel="noopener">Neuronpedia</a> <em>· Browse and steer real features in your browser. No code needed.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can find a feature on Neuronpedia, explain what it represents, and change a model's output by steering it.</span>
+    </article>
+
+    <!-- 11 POST-TRANSFORMER -->
+    <article class="proj" id="t11">
+      <div class="ptag"><span class="r">Topic 11</span><span>Inside the model</span></div>
+      <h3 class="display">Post-transformer architectures</h3>
+      <p class="one">New model designs that could replace, or mix with, the transformer: the "T" in GPT.</p>
+
+      <h4>What it means</h4>
+      <p>Almost every AI model since 2017 is a transformer. Transformers compare every word with every other word, so a document twice as long costs about four times as much, and memory keeps growing. The alternatives:</p>
+      <ul class="now">
+        <li><b>State-space models</b>Like <a href="https://arxiv.org/abs/2312.00752" target="_blank" rel="noopener">Mamba</a>. They read in order and keep a compact running summary, so cost grows in a straight line.</li>
+        <li><b>Diffusion LLMs</b>Instead of one word at a time, they draft the whole answer and refine it, like image generators do. <a href="https://www.inceptionlabs.ai/" target="_blank" rel="noopener">Inception's Mercury</a> is an early example.</li>
+        <li><b>Memory designs</b>Like <a href="https://arxiv.org/abs/2501.00663" target="_blank" rel="noopener">Titans</a>, which add a long-term memory that learns while it runs.</li>
+      </ul>
+
+      <h4>Where it is now</h4>
+      <p><strong>Hybrids are winning.</strong> Instead of a full replacement, many new open models mix a few attention layers with many Mamba-style layers, getting most of the quality for much less cost. No pure alternative has beaten the transformer at the frontier yet.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>Much cheaper and faster AI.</li>
+        <li>Models that can read whole books or codebases at once.</li>
+        <li>Powerful AI that runs on your phone.</li>
+        <li>If you understand architectures, you understand where AI is going.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2312.00752" target="_blank" rel="noopener">Mamba: Linear-Time Sequence Modeling with Selective State Spaces</a>
+          <span class="pmeta">Albert Gu &amp; Tri Dao · 2023</span>
+          <span class="pdesc">The state-space model that showed you can match transformers while cost grows in a straight line.</span>
+          <span class="pread"><strong>How to read it:</strong> Read the Visual Guide to Mamba below first, then the paper's introduction.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2502.09992" target="_blank" rel="noopener">Large Language Diffusion Models</a>
+          <span class="pmeta">Nie et al. · LLaDA, 2025</span>
+          <span class="pdesc">Shows a diffusion model trained from scratch can compete with a transformer chatbot of similar size.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=BDTVVlUU1Ck" target="_blank" rel="noopener">Intuition behind Mamba and State Space Models</a> <em>· Maarten Grootendorst, 24 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=bmr718eZYGU" target="_blank" rel="noopener">Text diffusion: A new paradigm for LLMs</a> <em>· Julia Turc, 24 min.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state" target="_blank" rel="noopener">A Visual Guide to Mamba and State Space Models</a> <em>· Diagrams, almost no maths.</em></span></li>
+        <li><span class="kind">Course</span><span><a href="https://www.youtube.com/watch?v=kCc8FmEb1nY" target="_blank" rel="noopener">Let's build GPT: from scratch, in code</a> <em>· Andrej Karpathy, 2 hrs. Understand the transformer first, then its rivals make sense.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.inceptionlabs.ai/" target="_blank" rel="noopener">Mercury by Inception</a> <em>· Watch a diffusion model write a whole answer at once.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can explain why a transformer slows down on long documents, and how Mamba avoids it.</span>
+    </article>
+
+    <!-- 12 RSI -->
+    <article class="proj" id="t12">
+      <div class="ptag"><span class="r">Topic 12</span><span>Inside the model</span></div>
+      <h3 class="display">Recursive self-improvement</h3>
+      <p class="one">AI that helps build better AI, which then builds even better AI.</p>
+
+      <h4>What it means</h4>
+      <p>If AI can do AI research, each new model helps make the next one faster. That's a loop, and loops can speed up quickly. It's the biggest question in AI right now, because it decides how fast everything else on this list moves.</p>
+
+      <h4>Where it is now</h4>
+      <ul class="now">
+        <li><b>AlphaEvolve</b>Google DeepMind's coding agent <a href="https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/" target="_blank" rel="noopener">discovered better algorithms</a>, including ones that sped up training of the Gemini models it runs on.</li>
+        <li><b>Darwin Gödel Machine</b>A research agent that <a href="https://sakana.ai/dgm/" target="_blank" rel="noopener">rewrites its own code</a> and keeps the versions that score better on coding tests.</li>
+        <li><b>Long tasks</b>METR found the length of tasks AI can finish on its own <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank" rel="noopener">has been doubling about every 7 months</a>.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> today's examples improve against a fixed test, not open-endedly. 2026 papers argue many claims need <a href="https://arxiv.org/abs/2610.27610" target="_blank" rel="noopener">much stricter checking</a>. It's a partial loop, not a runaway one, at least for now.</p>
+
+      <h4>Why it matters</h4>
+      <ul class="learn">
+        <li>It sets the speed of progress for every other topic here.</li>
+        <li>Policy, safety and governance work is growing fast.</li>
+        <li>AI research engineers are using these loops daily.</li>
+        <li>Understanding it helps you cut through hype from both sides.</li>
+      </ul>
+
+      <h4>The research papers</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Start with this paper</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2505.22954" target="_blank" rel="noopener">Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents</a>
+          <span class="pmeta">Zhang et al., UBC, Vector Institute &amp; Sakana AI · 2025</span>
+          <span class="pdesc">An agent that rewrites its own code and keeps the improvements. A real, small-scale self-improvement loop.</span>
+          <span class="pread"><strong>How to read it:</strong> Read the abstract, then look at the tree diagram of how the agent evolved.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://arxiv.org/abs/2506.13131" target="_blank" rel="noopener">AlphaEvolve: A coding agent for scientific and algorithmic discovery</a>
+          <span class="pmeta">Novikov et al., Google DeepMind · 2025</span>
+          <span class="pdesc">The technical report behind AlphaEvolve, including how it sped up parts of Gemini's own training.</span>
+        </div>
+      </div>
+
+      <h4>Learn it free</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=npeTPuhI454" target="_blank" rel="noopener">Recursive Self-Improvement: What's the actual evidence?</a> <em>· Julia Turc, 21 min. A balanced start.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=1NHPDzpfR6Y" target="_blank" rel="noopener">Recursive self-improvement has started</a> <em>· Dwarkesh Patel, 44 min. The bullish case.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/" target="_blank" rel="noopener">AlphaEvolve</a> <em>· Google DeepMind blog. A real example of AI improving the systems behind AI.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank" rel="noopener">Measuring AI ability to complete long tasks</a> <em>· METR. The chart everyone cites.</em></span></li>
+        <li><span class="kind">Read</span><span><a href="https://ai-2027.com/" target="_blank" rel="noopener">AI 2027</a> <em>· A detailed scenario of how this could unfold. Read it as a forecast, not a fact.</em></span></li>
+      </ul>
+      <span class="track"><strong>You've got it when:</strong> you can name two real examples of AI improving AI, and explain what's still missing for a full loop.</span>
+    </article>
+
+  </div>
+</section>
+
+<!-- PAPERS -->
+<section class="block" id="papers">
+  <div class="wrap">
+    <span class="eyebrow">Part 03 · The reading list</span>
+    <h2 class="display">12 topics, 12 papers to start with</h2>
+    <p class="intro">One starter paper per topic, all free to read. Save this list. Each topic card above also has a second paper to read next, so 23 papers in all.</p>
+
+    <ol class="plist">
+      <li><span class="pn">01</span><div><span class="ptopic">World models</span><a href="https://arxiv.org/abs/1803.10122" target="_blank" rel="noopener">World Models</a><em>David Ha &amp; Jürgen Schmidhuber · 2018</em></div></li>
+      <li><span class="pn">02</span><div><span class="ptopic">Spatial intelligence</span><a href="https://arxiv.org/abs/2412.14171" target="_blank" rel="noopener">Thinking in Space: How Multimodal LLMs See, Remember, and Recall Spaces</a><em>Yang et al., with Fei-Fei Li · 2024</em></div></li>
+      <li><span class="pn">03</span><div><span class="ptopic">Biological foundation models</span><a href="https://www.nature.com/articles/s41586-026-10176-5" target="_blank" rel="noopener">Genome modelling and design across all domains of life with Evo 2</a><em>Brixi et al., Arc Institute · Nature, 2026</em></div></li>
+      <li><span class="pn">04</span><div><span class="ptopic">Continual learning</span><a href="https://arxiv.org/abs/1612.00796" target="_blank" rel="noopener">Overcoming catastrophic forgetting in neural networks</a><em>Kirkpatrick et al., DeepMind · 2016</em></div></li>
+      <li><span class="pn">05</span><div><span class="ptopic">Agent economies</span><a href="https://arxiv.org/abs/2509.10147" target="_blank" rel="noopener">Virtual Agent Economies</a><em>Tomašev et al., Google DeepMind · 2025</em></div></li>
+      <li><span class="pn">06</span><div><span class="ptopic">AI scientists</span><a href="https://arxiv.org/abs/2502.18864" target="_blank" rel="noopener">Accelerating scientific discovery with Co-Scientist</a><em>Gottweis et al., Google · 2025</em></div></li>
+      <li><span class="pn">07</span><div><span class="ptopic">AI-driven drug discovery</span><a href="https://www.nature.com/articles/s41591-025-03743-2" target="_blank" rel="noopener">A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial</a><em>Xu et al., Insilico Medicine · Nature Medicine, 2025</em></div></li>
+      <li><span class="pn">08</span><div><span class="ptopic">Humanoid robots</span><a href="https://arxiv.org/abs/2410.24164" target="_blank" rel="noopener">π0: A Vision-Language-Action Flow Model for General Robot Control</a><em>Black et al., Physical Intelligence · 2024</em></div></li>
+      <li><span class="pn">09</span><div><span class="ptopic">Persistent personal agents</span><a href="https://arxiv.org/abs/2310.08560" target="_blank" rel="noopener">MemGPT: Towards LLMs as Operating Systems</a><em>Packer et al., UC Berkeley · 2023</em></div></li>
+      <li><span class="pn">10</span><div><span class="ptopic">Mechanistic interpretability</span><a href="https://transformer-circuits.pub/2025/attribution-graphs/biology.html" target="_blank" rel="noopener">On the Biology of a Large Language Model</a><em>Lindsey et al., Anthropic · 2025</em></div></li>
+      <li><span class="pn">11</span><div><span class="ptopic">Post-transformer architectures</span><a href="https://arxiv.org/abs/2312.00752" target="_blank" rel="noopener">Mamba: Linear-Time Sequence Modeling with Selective State Spaces</a><em>Albert Gu &amp; Tri Dao · 2023</em></div></li>
+      <li><span class="pn">12</span><div><span class="ptopic">Recursive self-improvement</span><a href="https://arxiv.org/abs/2505.22954" target="_blank" rel="noopener">Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents</a><em>Zhang et al., UBC, Vector Institute &amp; Sakana AI · 2025</em></div></li>
+    </ol>
+
+    <div class="why" style="margin-top:26px">
+      <span class="eyebrow">How to read a research paper (without a PhD)</span>
+      <p>Don't read it top to bottom. Use the three-pass method from <a href="https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf" target="_blank" rel="noopener">"How to Read a Paper" by S. Keshav</a>:</p>
+      <ol class="passes">
+        <li><strong>5 minutes:</strong> title, abstract, headings, conclusion. Can you say what problem it solves?</li>
+        <li><strong>1 hour:</strong> the figures, tables and examples. Skip the maths. Note what you don't get.</li>
+        <li><strong>Only if you need it:</strong> the details and maths, like you're rebuilding it yourself.</li>
+      </ol>
+      <p>Stuck on a section? Paste it into an AI assistant and ask it to explain it like you're new to the field. Then check its answer against the paper.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE TO START -->
+<section class="block" id="start">
+  <div class="wrap">
+    <span class="eyebrow">Part 04 · Where to start</span>
+    <h2 class="display">Pick your lane</h2>
+    <p class="intro">Don't try to learn all 12. Pick the lane closest to you, go deep on the first topic for a month, then add the next. Tap a topic to jump to it.</p>
+
+    <div class="pick">
+      <div>
+        <b>You code or study CS</b>
+        <p>Go inside the model. These have the most open problems a student can work on.</p>
+        <div class="order"><a href="#t10">10 Interpretability</a><a href="#t11">11 Architectures</a><a href="#t9">09 Personal agents</a></div>
+      </div>
+      <div>
+        <b>You're in bio, pharma or health</b>
+        <p>You already have the domain knowledge. Add the AI and you're rare.</p>
+        <div class="order"><a href="#t3">03 Bio models</a><a href="#t7">07 Drug discovery</a><a href="#t6">06 AI scientists</a></div>
+      </div>
+      <div>
+        <b>You like 3D, design, games or hardware</b>
+        <p>The physical-world lane. Visual, hands-on and moving fast.</p>
+        <div class="order"><a href="#t2">02 Spatial</a><a href="#t1">01 World models</a><a href="#t8">08 Humanoids</a></div>
+      </div>
+      <div>
+        <b>Non-technical, want to stay ahead</b>
+        <p>Watch the "Start here" videos. Understand the shifts, then use the tools.</p>
+        <div class="order"><a href="#t12">12 Self-improvement</a><a href="#t9">09 Personal agents</a><a href="#t5">05 Agent economies</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BASICS -->
+<section class="block" id="basics">
+  <div class="wrap">
+    <span class="eyebrow">Part 05 · The basics</span>
+    <h2 class="display">New to AI? Start here</h2>
+    <p class="intro">All 12 topics build on how neural networks work. If any of the videos above lose you, come back here first.</p>
+    <div class="why">
+      <span class="eyebrow">The foundation</span>
+      <p><a href="https://www.3blue1brown.com/topics/neural-networks" target="_blank" rel="noopener">3Blue1Brown: Neural Networks</a>: the best visual explanation of how neural networks and transformers learn. No coding needed.</p>
+      <p><a href="https://karpathy.ai/zero-to-hero.html" target="_blank" rel="noopener">Andrej Karpathy: Neural Networks, Zero to Hero</a>: build them yourself in Python, from scratch up to GPT. Free.</p>
+      <p><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">Attention Is All You Need</a> (Vaswani et al., 2017): paper zero. The transformer paper that almost everything here builds on, or is trying to replace.</p>
+    </div>
+    <div class="note">
+      <b>One habit that puts you ahead:</b> each topic's "Start here" video is under 20 minutes. Watch one a day for 12 days and you'll know more about where AI is going than most people working in tech.
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-card">
+      <span class="eyebrow">Don't chase the wave</span>
+      <h3 class="display">Get ahead of it</h3>
+      <p>I break down topics like these every week: what's real, what's hype, and how to learn it for free. If you like any of these topics, follow along.</p>
+      <a class="btn" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">Follow @aiwithunnati</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="name">Unnati Tripathi</div>
+    <div class="title">AI Educator &amp; Content Creator · CEO &amp; Co-Founder, Maester Labs</div>
+    <a href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">@aiwithunnati</a>
+    <p class="fine">Status of each topic checked on 19 December 2026. This field moves fast, so check the linked sources for the latest. All resources are free to access; some tools may have paid tiers.</p>
+    <div class="copy">© 2026 Unnati Tripathi. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="totop" id="totop" href="#map">↑ The 12</a>
+
+<script>
+(function(){
+  var b=document.getElementById('totop');
+  var m=document.getElementById('map');
+  window.addEventListener('scroll',function(){
+    b.classList.toggle('show',window.scrollY>m.offsetTop+600);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
